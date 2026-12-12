@@ -58,6 +58,8 @@ shadow_enabled = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -28, -2, -16)
 script = ExtResource("3_world")
 Size = Vector3(56, 14, 32)
+ReverbOnly = true
+MetersPerUnit = 1.0001
 
 [node name="Carpet" type="Node" parent="VAWorld" unique_id=1621099027]
 script = ExtResource("4_custommaterial")
@@ -77,7 +79,7 @@ FlatTransmissionHF = 0.0
 metadata/_custom_type_script = "uid://dt7vjin680gmm"
 
 [node name="Listener" type="Node3D" parent="." unique_id=148582785]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 1, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.377937, 1, 0)
 script = ExtResource("5_listener")
 HasRelativeReverb = true
 OcclusionRayCount = 1024
@@ -90,11 +92,12 @@ ScatteringSeed = 1765728616
 mesh = SubResource("SphereMesh_marker_listener")
 
 [node name="VASource" type="Node3D" parent="." unique_id=1430431671]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.537472, 5.0733376, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.023888, 5.634632, 0.87111664)
 script = ExtResource("6_source")
 ReverbRayCount = 64
 ReverbBounceCount = 64
 ScatteringSeed = 1303946308
+ReferenceDistance = 30.0
 Looping = true
 Streams = [ExtResource("1_speech")]
 Autoplay = true
@@ -111,7 +114,7 @@ mesh = SubResource("BoxMesh_floor")
 metadata/vercidium_audio_material = "metal"
 
 [node name="ConcreteFloor2" type="MeshInstance3D" parent="." unique_id=404155591]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.28318787, 15.796764, 0.06461334)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.346725, 15.796764, 0.06461334)
 mesh = SubResource("BoxMesh_floor")
 metadata/vercidium_audio_material = "metal"
 
